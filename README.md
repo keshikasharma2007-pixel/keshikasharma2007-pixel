@@ -2,7 +2,7 @@
 
 I'm a Computer Science student at **The University of Texas at Austin** (B.S., minor in Entrepreneurship, graduating December 2028). I like building backend systems, AI-powered applications, and tools that make data easier to work with, and I'm getting into security operations and AI research on the side.
 
-📫 **Contact:** keshika.sharma@utexas.edu
+**Contact:** keshika.sharma@utexas.edu
 
 ---
 
