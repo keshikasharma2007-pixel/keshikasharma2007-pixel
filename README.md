@@ -1,4 +1,4 @@
-# Hi, I'm Keshika 👋
+# Hi, I'm Keshika
 
 I'm a Computer Science student at **The University of Texas at Austin** (B.S., minor in Entrepreneurship, graduating December 2028). I like building backend systems, AI-powered applications, and tools that make data easier to work with, and I'm getting into security operations and AI research on the side.
 
@@ -6,15 +6,15 @@ I'm a Computer Science student at **The University of Texas at Austin** (B.S., m
 
 ---
 
-## 🔭 Currently
+## Currently
 
-- 🔐 Joining the **UT Regional Security Operations Center** as a Student Analyst in January 2027
-- 🧑‍🏫 Course Assistant for CS at UT Austin
-- 🔬 Replicating the results of a deepfake detection research paper (details below)
+- Joining the **UT Regional Security Operations Center** as a Student Analyst in January 2027
+- Course Assistant for CS at UT Austin
+- Replicating the results of a deepfake detection research paper (details below)
 
 ---
 
-## 💼 Experience
+## Experience
 
 **Student Analyst, UT Regional Security Operations Center (RSOC)** · *Starting Jan 2027*
 Selected to monitor, triage, and escalate security alerts for 3,300+ public sector entities across Texas.
@@ -30,7 +30,7 @@ Redesigned the nonprofit's website (+28.5% traffic, 2,902 unique viewers) and bu
 
 ---
 
-## 🛠️ Projects
+## Projects
 
 ### [pgstream](https://github.com/keshikasharma2007-pixel/pgstream)
 `Python` `Flask` `PostgreSQL` `Docker`
@@ -57,11 +57,11 @@ Deepfake detectors built on vision foundation models like CLIP tend to over-rely
 
 My goal is to independently reproduce the paper's reported generalization results and document what I learn along the way.
 
-🚧 *Replication repo and notes coming soon.*
+*Replication repo and notes coming soon.*
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 **Languages:** Java · Python · C · JavaScript · TypeScript · SQL · Assembly
 **Frameworks:** Spring Boot · React · React Native · Flask
@@ -70,12 +70,12 @@ My goal is to independently reproduce the paper's reported generalization result
 
 ---
 
-## 🎓 Learning
+## Learning
 
 Google Cybersecurity Professional Certificate (in progress) · UR2PhD Pre-Research Experience Course
 
 ---
 
-## 🎲 Off the clock
+## Off the clock
 
 Flute · thriller and mystery books · 2000s Bollywood comedies · true crime podcasts
